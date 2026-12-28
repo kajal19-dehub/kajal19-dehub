@@ -12,7 +12,7 @@
 <a href="https://github.com/kajal19-dehub">
 <img src="https://img.shields.io/badge/GitHub-kajal19--dehub-181717?style=for-the-badge&logo=github"/>
 </a>
-<a href="https://www.linkedin.com/in/kajaldwivedi19/">\
+<a href="https://www.linkedin.com/in/kajaldwivedi19/">
 <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin"/>
 </a>
 <a href="mailto:kajaldwivedi10f30271.17@gmail.com">
