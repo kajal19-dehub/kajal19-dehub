@@ -1,3 +1,4 @@
+[Kajal-Terminal.zip](https://github.com/user-attachments/files/36933946/Kajal-Terminal.zip)
 <img src="./studio.png" width="100%" alt="Kajal Dwivedi — Software Engineer">
 
 <p align="center">
