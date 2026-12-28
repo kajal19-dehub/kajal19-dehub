@@ -1,5 +1,6 @@
 <img width="100%" alt="Developer profile / Kajal Dwivedi" src="https://readme-typing-svg.demolab.com/?font=Space+Mono&amp;weight=700&amp;size=21&amp;color=191915&amp;background=F7F3E9&amp;width=860&amp;height=48&amp;vCenter=true&amp;duration=1000&amp;repeat=false&amp;lines=++GITHUB+%2F+PROFILE+++++++++++++++++++++++++++++++%40kajal19-dehub">
 
+<img width="800" height="800" alt="Kajal-avatar" src="https://github.com/user-attachments/assets/062e563a-c226-4428-956f-8ddabe702ca8" />
 <table>
 <tr>
 <td width="30%" align="center">
@@ -101,5 +102,3 @@ That’s the part of development I’m continuing to explore in my own projects,
 <p align="center">
   <a href="mailto:kajaldwivedi10f30271.17@gmail.com"><img width="100%" alt="Email Kajal about a role or collaboration" src="https://readme-typing-svg.demolab.com/?font=Space+Mono&amp;weight=700&amp;size=21&amp;color=F7F3E9&amp;background=191915&amp;center=true&amp;vCenter=true&amp;width=860&amp;height=62&amp;duration=2300&amp;pause=3200&amp;lines=Now+studying+%2F+REST+APIs+and+system+design;Have+a+project+in+mind%3F+++Email+me+%E2%86%97"></a>
 </p>
-<img width="800" height="800" alt="Kajal-avatar" src="https://github.com/user-attachments/assets/062e563a-c226-4428-956f-8ddabe702ca8" />
-<img width="800" height="800" alt="Kajal-avatar" src="https://github.com/user-attachments/assets/71c88692-41ee-423d-8e76-dbf2234a58dd" />
