@@ -1,55 +1,197 @@
-<img src="./studio.png" width="100%" alt="Kajal Dwivedi — Software Engineer">
+<!-- ANIMATED HEADER -->
 
-<img src="./terminal.svg" width="100%" alt="Kajal’s terminal — Java, React, Node.js and 200+ LeetCode problems solved">
+<div align="center">
 
-<p align="center">
-  <a href="https://www.linkedin.com/in/kajaldwivedi19/"><code>LinkedIn ↗</code></a> &nbsp;
-  <a href="mailto:kajaldwivedi10f30271.17@gmail.com"><code>Email ↗</code></a> &nbsp;
-  <a href="https://flipzon-o7ul.onrender.com/"><code>Try Flipzon ↗</code></a>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:09090b,50:172554,100:2563eb&height=180&section=header&text=Kajal%20Dwivedi&fontSize=48&fontColor=ffffff&fontAlignY=38&animation=fadeIn&desc=Software%20Developer%20%7C%20Java%20%7C%20Full%20Stack&descAlignY=60&descSize=16" />
+
+<a href="https://git.io/typing-svg">
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&duration=3000&pause=1000&color=58A6FF&center=true&vCenter=true&width=650&lines=Computer+Science+Engineering+Student;Java+%7C+Full+Stack+Developer;200%2B+LeetCode+Problems+Solved;Building+Ideas+Into+Real+Applications;Always+Learning+Something+New!" />
+</a>
+
+<p>
+<a href="https://github.com/kajal19-dehub">
+<img src="https://img.shields.io/badge/GitHub-kajal19--dehub-181717?style=for-the-badge&logo=github"/>
+</a>
+<a href="https://www.linkedin.com/in/kajaldwivedi19/">\
+<img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin"/>
+</a>
+<a href="mailto:kajaldwivedi10f30271.17@gmail.com">
+<img src="https://img.shields.io/badge/Email-Contact_Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
+</a>
 </p>
 
-<p align="center">
-  I’m a final-year B.Tech student in Computer Science and Engineering at <strong>Lovely Professional University</strong>.
-  I build full-stack apps with React and Node.js and solve algorithm problems in Java.
-  I’ve solved <strong>200+ problems on LeetCode</strong> and I’m currently studying system design.
+<img src="https://komarev.com/ghpvc/?username=kajal19-dehub&label=Profile%20Views&color=2563eb&style=flat-square" />
+
+</div>
+
+---
+
+## 👩‍💻 About Me
+
+Hello! I'm **Kajal Dwivedi**, a final-year Computer Science and Engineering student at **Lovely Professional University (LPU)**.
+
+I'm passionate about software development, problem-solving, and creating applications that solve real-world problems.
+
+- 🎓 Pursuing B.Tech in Computer Science and Engineering.
+- 💻 Java is my primary programming language.
+- 🚀 Interested in Full-Stack Development and Software Engineering.
+- 🧠 Solved **200+ problems on LeetCode**.
+- 🔐 Experience with API integration and JWT authentication.
+- 🌱 Currently exploring Data Structures, Algorithms and System Design.
+- 🤝 Open to learning, collaboration and software development opportunities.
+
+---
+
+## 📊 GitHub Analytics
+
+<div align="center">
+
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=kajal19-dehub&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" />
+
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=kajal19-dehub&layout=compact&theme=tokyonight&hide_border=true" />
+
+<br/>
+
+<img width="70%" src="https://streak-stats.demolab.com?user=kajal19-dehub&theme=tokyonight&hide_border=true" />
+
+</div>
+
+---
+
+## 🛠️ Technical Skills
+
+### Programming Languages
+
+<p>
+<img src="https://skillicons.dev/icons?i=java,cpp,python,js" />
 </p>
 
-<h3 align="center"><code>~/stack</code></h3>
+### Frontend Development
 
-<p align="center">
-  <img width="410" src="https://skillicons.dev/icons?i=java,cpp,python,js,html,css,react,angular,nodejs,express,mysql,mongodb,git,github,vscode,postman&amp;perline=8&amp;theme=dark" alt="Java, C++, Python, JavaScript, HTML, CSS, React, Angular, Node.js, Express, MySQL, MongoDB, Git, GitHub, VS Code and Postman">
+<p>
+<img src="https://skillicons.dev/icons?i=html,css,react,angular" />
 </p>
 
-<h3 align="center"><code>~/projects</code></h3>
+### Backend Development
 
-<table>
-<tr>
-<td width="28%"><strong>Flipzon</strong><br><a href="https://flipzon-o7ul.onrender.com/">Live demo ↗</a></td>
-<td>Explore a fashion lookbook, search for clothes and accessories, and save favourite pieces to a wishlist.<br><sub>Fashion e-commerce · Product search · Wishlist</sub></td>
-</tr>
-<tr>
-<td><strong>WasteZero</strong><br><a href="https://github.com/kajal19-dehub/EcoLoop-DevOps">Source code ↗</a></td>
-<td>Coordinate recycling pickups through separate dashboards for residents, volunteers and administrators.<br><sub>React · Node.js · JWT authentication</sub></td>
-</tr>
-<tr>
-<td><strong>AI Image Generator</strong><br><a href="https://github.com/kajal19-dehub/AI-Image-Generator">Source code ↗</a></td>
-<td>Turn a text prompt into an image through a React interface connected to an image generation API.<br><sub>React · JavaScript · HTML · CSS</sub></td>
-</tr>
-</table>
-
-<h3 align="center"><code>~/github/activity</code></h3>
-
-<p align="center">
-  <a href="https://github.com/kajal19-dehub?tab=repositories"><img width="48%" alt="GitHub statistics" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=kajal19-dehub&amp;theme=tokyonight"></a>
-  <a href="https://github.com/kajal19-dehub?tab=repositories"><img width="48%" alt="Languages by repository" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=kajal19-dehub&amp;theme=tokyonight"></a>
-  <br>
-  <img width="75%" alt="GitHub contribution streak" src="https://streak-stats.demolab.com/?user=kajal19-dehub&amp;theme=tokyonight&amp;hide_border=true&amp;ring=5EEAD4&amp;fire=C4B5FD&amp;currStreakLabel=5EEAD4">
+<p>
+<img src="https://skillicons.dev/icons?i=nodejs,express" />
 </p>
 
-<img src="./cat.svg" width="100%" alt="">
+### Databases
 
-<p align="center">
-  <sub>Infosys Springboard · Completed a virtual internship in full-stack development</sub><br><br>
-  <strong>Open to software engineering roles and collaborations</strong><br>
-  <a href="mailto:kajaldwivedi10f30271.17@gmail.com"><code>send mail</code></a> &nbsp; · &nbsp; <a href="https://www.linkedin.com/in/kajaldwivedi19/"><code>connect on LinkedIn</code></a>
+<p>
+<img src="https://skillicons.dev/icons?i=mysql,mongodb" />
 </p>
+
+### Tools & Technologies
+
+<p>
+<img src="https://skillicons.dev/icons?i=git,github,vscode,postman" />
+</p>
+
+---
+
+## 🚀 Featured Projects
+### 1. Flipzon
+
+A fashion storefront where shoppers can browse a seasonal lookbook, search for clothing and accessories, and save favourites to a wishlist.
+
+[🔗 View Project](https://flipzon-o7ul.onrender.com)
+### ♻️ 2. WasteZero — Smart Waste Pickup & Recycling Platform
+
+A smart waste management platform designed to make waste collection more organized and convenient.
+
+**Key Features**
+- User, volunteer and administrator dashboards.
+- JWT-based authentication.
+- API integration.
+- Frontend and backend functionality.
+- Organized waste pickup management.
+
+**Tech Stack:** React.js · Node.js · JavaScript · APIs · JWT · Database
+
+[🔗 View Project Repository](https://github.com/kajal19-dehub/EcoLoop-DevOps)
+
+---
+
+
+## 💼 Experience
+
+### Infosys Springboard — Virtual Internship
+
+Completed a virtual internship providing practical exposure to full-stack development.
+
+- Learned how frontend and backend technologies work together.
+- Gained practical understanding of technology integration.
+- Explored real-world application development concepts.
+
+---
+
+## 🎓 Education
+
+**Bachelor of Technology (B.Tech)**
+
+Computer Science and Engineering
+
+Lovely Professional University (LPU), Punjab, India.
+
+---
+
+## 🏅 Achievements
+
+- 🧩 Solved 200+ problems on LeetCode.
+- 💻 Built multiple practical development projects.
+- 🚀 Developed an AI-powered image generation application.
+- 📚 Completed Infosys Springboard virtual internship.
+- 🌱 Continuously improving software engineering skills.
+
+---
+
+## 🔭 Current Focus
+
+```text
+01. Strengthening Java & Object-Oriented Programming
+02. Data Structures & Algorithms
+03. Backend Development & REST APIs
+04. System Design Fundamentals
+05. Building Scalable Applications
+```
+
+---
+
+## 🐍 My Contribution Graph
+
+<div align="center">
+
+<img src="https://raw.githubusercontent.com/kajal19-dehub/kajal19-dehub/output/github-contribution-grid-snake-dark.svg" alt="Contribution Snake Animation" />
+
+</div>
+
+---
+
+## 🤝 Let's Connect
+
+<div align="center">
+
+I'm always excited to connect with developers, explore new technologies, and build meaningful projects.
+
+<a href="https://github.com/kajal19-dehub">
+<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
+
+<a href="https://www.linkedin.com/in/kajaldwivedi19/">\
+<img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
+</a>
+
+<a href="mailto:kajaldwivedi10f30271.17@gmail.com">
+<img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
+</a>
+
+<br/><br/>
+
+### ✨ "Code. Learn. Build. Repeat."
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:2563eb,50:172554,100:09090b&height=110&section=footer"/>
+
+</div>  make it more attractive and good with minimilaist vibe and add this project also in it https://flipzon-o7ul.onrender.com/
