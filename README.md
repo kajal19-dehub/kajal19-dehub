@@ -3,7 +3,7 @@
 <table>
 <tr>
 <td width="30%" align="center">
-<a href="https://github.com/kajal19-dehub"><img width="190" alt="Kajal Dwivedi’s GitHub avatar" src="https://github.com/kajal19-dehub.png?size=400"></a>
+<a href="https://github.com/kajal19-dehub"><img width="156" alt="Kajal Dwivedi’s GitHub avatar" src="https://github.com/kajal19-dehub.png?size=460"></a>
 </td>
 <td width="70%">
 <img width="100%" alt="Kajal Dwivedi" src="https://readme-typing-svg.demolab.com/?font=Press+Start+2P&amp;size=48&amp;color=191915&amp;background=F7F3E9&amp;width=540&amp;height=164&amp;multiline=true&amp;vCenter=true&amp;duration=900&amp;pause=100&amp;repeat=false&amp;lines=+Kajal;+Dwivedi">
@@ -21,21 +21,61 @@
   <a href="https://flipzon-o7ul.onrender.com/"><code>Try Flipzon ↗</code></a>
 </p>
 
-I’m **Kajal Dwivedi**, a final-year B.Tech student in Computer Science and Engineering at **Lovely Professional University**, Punjab, India. I build web apps with React and Node.js. Java is my first choice for algorithms, and I’ve solved **200+ problems on LeetCode**.
+## `~/about`
+
+Hi, I’m **Kajal Dwivedi**, a final-year B.Tech student studying Computer Science and Engineering at **Lovely Professional University** in Punjab, India.
+
+I like working on both sides of a web app. In **React**, I think about what someone needs to see next. On the **Node.js** side, I work on the APIs and authentication that make those interactions possible. WasteZero brought those two interests together. A resident requesting a pickup and a volunteer organising one need different views of the same request.
+
+**Java** is where I practise problem-solving. I’ve solved **200+ problems on LeetCode**, and I’m now exploring how the same choices about data structures and efficiency come up in REST APIs and larger systems.
+
+I’m open to **software engineering roles** and collaborations on full-stack projects.
 
 ## `~/projects`
 
-### [Flipzon ↗](https://flipzon-o7ul.onrender.com/) &nbsp; · &nbsp; Fashion storefront
+<img width="100%" alt="Selected projects" src="https://readme-typing-svg.demolab.com/?font=Space+Mono&amp;weight=700&amp;size=20&amp;color=191915&amp;background=F7F3E9&amp;center=true&amp;vCenter=true&amp;width=800&amp;height=48&amp;duration=1800&amp;pause=3200&amp;lines=%24+ls+~%2Fprojects;Flipzon+++%2F+++WasteZero+++%2F+++AI+Image+Generator">
 
-I built Flipzon for two kinds of shoppers. If you’re looking for inspiration, start with the seasonal lookbook and browse by category. If you already know what you want, search for clothing or accessories and save your favourites to a wishlist.
+<table>
+<tr>
+<td width="15%" align="center"><a href="https://flipzon-o7ul.onrender.com/"><img width="44" alt="Flipzon" src="https://api.iconify.design/lucide/shopping-bag.svg?color=%23978a70&amp;width=56&amp;height=56"></a></td>
+<td>
+<strong>Flipzon</strong> &nbsp; · &nbsp; <em>Fashion storefront</em>
+<p>I designed two ways to shop. Browse a seasonal lookbook when you want ideas, or search directly for a particular piece. A wishlist lets you save finds from either route and revisit them together.</p>
+<a href="https://flipzon-o7ul.onrender.com/"><code>Visit the store ↗</code></a>
+</td>
+</tr>
+<tr>
+<td width="15%" align="center"><a href="https://github.com/kajal19-dehub/EcoLoop-DevOps"><img width="44" alt="WasteZero" src="https://api.iconify.design/lucide/recycle.svg?color=%23978a70&amp;width=56&amp;height=56"></a></td>
+<td>
+<strong>WasteZero</strong> &nbsp; · &nbsp; <em>Pickup coordination and recycling</em>
+<p>I built separate dashboards for residents, volunteers and administrators so each group can focus on its part of a waste pickup. The React interface connects to Node.js APIs and uses JWTs for sign-in.</p>
+<a href="https://github.com/kajal19-dehub/EcoLoop-DevOps"><code>View repository ↗</code></a>
+</td>
+</tr>
+<tr>
+<td width="15%" align="center"><a href="https://github.com/kajal19-dehub/AI-Image-Generator"><img width="44" alt="AI Image Generator" src="https://api.iconify.design/lucide/image.svg?color=%23978a70&amp;width=56&amp;height=56"></a></td>
+<td>
+<strong>AI Image Generator</strong> &nbsp; · &nbsp; <em>Text-to-image web app</em>
+<p>I connected a React prompt form to an image generation API. The app sends a written description to the service and displays the returned image on the same page, so you can edit the prompt and try again.</p>
+<a href="https://github.com/kajal19-dehub/AI-Image-Generator"><code>View repository ↗</code></a>
+</td>
+</tr>
+</table>
 
-[**Explore the live store →**](https://flipzon-o7ul.onrender.com/)
+## `~/experience`
 
-### [WasteZero ↗](https://github.com/kajal19-dehub/EcoLoop-DevOps) &nbsp; · &nbsp; Waste pickup and recycling
+<table>
+<tr>
+<td width="15%" align="center"><img width="44" alt="Development" src="https://api.iconify.design/lucide/terminal.svg?color=%23978a70&amp;width=56&amp;height=56"></td>
+<td><strong>Infosys Springboard</strong><br>Full-stack development · Virtual internship <code>Completed</code></td>
+</tr>
+</table>
 
-WasteZero brings pickup requests and collection planning into one app. Residents, volunteers and administrators each get a dashboard for their part of the process. I connected the React dashboards to Node.js APIs and used JWTs for authentication.
+<img width="100%" alt="Request and response flow between browser and backend" src="https://readme-typing-svg.demolab.com/?font=Space+Mono&amp;weight=700&amp;size=20&amp;color=191915&amp;background=F7F3E9&amp;center=true&amp;vCenter=true&amp;width=800&amp;height=48&amp;duration=1800&amp;pause=3200&amp;lines=Browser++-%3E++API+request++-%3E++Backend;Backend++-%3E++API+response++-%3E++Updated+UI">
 
-`React` `Node.js` `JavaScript` `JWT` &nbsp; [View source →](https://github.com/kajal19-dehub/EcoLoop-DevOps)
+During my internship, I learned to trace a user action through a full-stack application. I followed how the frontend collects input, how the backend processes a request and how the response changes what appears on screen.
+
+That’s the part of development I’m continuing to explore in my own projects, especially how to design APIs that serve different users of the same application.
 
 ## `~/stack`
 
@@ -45,14 +85,6 @@ WasteZero brings pickup requests and collection planning into one app. Residents
 | **Web** | `React` `Angular` `HTML` `CSS` `Node.js` `Express` |
 | **Data** | `MySQL` `MongoDB` |
 | **Tools** | `Git` `GitHub` `VS Code` `Postman` |
-
-## `~/experience`
-
-**Infosys Springboard** · Virtual internship in full-stack development
-
-I learned how a web interface sends requests to a backend and uses the response to update what users see.
-
-**Personal project** · I built an [AI image generator](https://github.com/kajal19-dehub/AI-Image-Generator) that turns a text prompt into an image using an external API.
 
 <details>
 <summary><code>$ git log --stat</code> &nbsp; GitHub activity and languages</summary>
@@ -69,3 +101,5 @@ I learned how a web interface sends requests to a backend and uses the response 
 <p align="center">
   <a href="mailto:kajaldwivedi10f30271.17@gmail.com"><img width="100%" alt="Email Kajal about a role or collaboration" src="https://readme-typing-svg.demolab.com/?font=Space+Mono&amp;weight=700&amp;size=21&amp;color=F7F3E9&amp;background=191915&amp;center=true&amp;vCenter=true&amp;width=860&amp;height=62&amp;duration=2300&amp;pause=3200&amp;lines=Now+studying+%2F+REST+APIs+and+system+design;Have+a+project+in+mind%3F+++Email+me+%E2%86%97"></a>
 </p>
+<img width="800" height="800" alt="Kajal-avatar" src="https://github.com/user-attachments/assets/062e563a-c226-4428-956f-8ddabe702ca8" />
+<img width="800" height="800" alt="Kajal-avatar" src="https://github.com/user-attachments/assets/71c88692-41ee-423d-8e76-dbf2234a58dd" />
