@@ -3,7 +3,15 @@
 <table>
 <tr>
 <td width="30%" align="center">
-<a href="https://github.com/kajal19-dehub"><img width="156" alt="Kajal Dwivedi’s GitHub avatar" src="https://github.com/kajal19-dehub.png?size=460"></a>
+<pre align="center">
+▄         ▄
+██▄     ▄██
+█▀███████▀█
+███████████
+█  ██▀██  █
+███▄ ▄ ▄███
+ ▀███████▀ 
+</pre>
 </td>
 <td width="70%">
 <img width="100%" alt="Kajal Dwivedi" src="https://readme-typing-svg.demolab.com/?font=Press+Start+2P&amp;size=48&amp;color=FFF8E9&amp;background=050505&amp;width=540&amp;height=164&amp;multiline=true&amp;vCenter=true&amp;duration=900&amp;pause=100&amp;repeat=false&amp;lines=+Kajal;+Dwivedi">
